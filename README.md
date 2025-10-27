@@ -1,1 +1,1 @@
-# tetris
+# Student Information System
